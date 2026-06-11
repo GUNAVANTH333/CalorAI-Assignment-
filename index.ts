@@ -1,3 +1,5 @@
+// Must be the very first import so gesture-handler initializes before anything else.
+import 'react-native-gesture-handler';
 import { registerRootComponent } from 'expo';
 
 import App from './App';
