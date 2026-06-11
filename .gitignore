@@ -30,6 +30,9 @@ yarn-error.*
 .DS_Store
 *.pem
 
+# IDE
+.idea/
+
 # Task brief / design assets (not part of the app source)
 Product Files/
 .claude/
